@@ -1,0 +1,11 @@
+{
+  "name": "CIVIX",
+  "short_name": "CIVIX",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#101b2b"
+}
